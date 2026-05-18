@@ -10,9 +10,13 @@ services:
       - N8N_PROTOCOL=http
       - GENERIC_TIMEZONE=UTC
       - GITHUB_TOKEN=${GITHUB_TOKEN}
+      - REPO_BASE_PATH=${REPO_BASE_PATH}
     volumes:
       - n8n_data:/home/node/.n8n
       - ./flows:/home/node/.n8n/workflows
+      - ${SSH_KEY_PATH:-${HOME}/.ssh/id_rsa}:/home/node/.ssh/id_rsa:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
 
 volumes:
   n8n_data:
