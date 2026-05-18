@@ -9,6 +9,7 @@ services:
       - N8N_PORT=5678
       - N8N_PROTOCOL=http
       - GENERIC_TIMEZONE=UTC
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
     volumes:
       - n8n_data:/home/node/.n8n
       - ./flows:/home/node/.n8n/workflows
