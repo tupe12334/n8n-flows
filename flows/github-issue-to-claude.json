@@ -101,6 +101,7 @@
     },
     {
       "parameters": {
+        "authentication": "privateKey",
         "resource": "command",
         "operation": "execute",
         "command": "={{ $json.command }}"
@@ -112,7 +113,7 @@
       "position": [1340, 300],
       "credentials": {
         "sshPrivateKey": {
-          "id": "host-ssh-creds",
+          "id": "FsNxEFKanHXP6A4R",
           "name": "Host SSH (localhost)"
         }
       }
