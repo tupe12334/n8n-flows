@@ -55,7 +55,7 @@
           "parameters": [
             {
               "name": "q",
-              "value": "=is:issue created:>{{ $json.since }}"
+              "value": "=is:issue created:>{{ $json.since }} user:tupe12334"
             },
             {
               "name": "sort",
