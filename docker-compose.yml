@@ -11,6 +11,7 @@ services:
       - GENERIC_TIMEZONE=UTC
       - GITHUB_TOKEN=${GITHUB_TOKEN}
       - REPO_BASE_PATH=${REPO_BASE_PATH}
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false
     volumes:
       - n8n_data:/home/node/.n8n
       - ./flows:/home/node/.n8n/workflows
